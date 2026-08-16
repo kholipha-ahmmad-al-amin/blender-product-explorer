@@ -1,0 +1,17 @@
+{
+  "number": 359,
+  "name": "blender-product-explorer",
+  "title": "Blender Product Explorer",
+  "niche": "procedural product visualization",
+  "target_user": "3D learners",
+  "primary_skill": "Blender",
+  "secondary_skills": "Explorer, validation, documentation, privacy-aware sample data",
+  "stack": "design",
+  "kind": "design",
+  "workflow": "search, filter, and inspect relationships in a domain dataset for procedural product visualization.",
+  "input_data": "safe catalog or graph records",
+  "expected_output": "interactive explorer and selected detail",
+  "uniqueness": "Domain blender-product addresses procedural product visualization; workflow explorer uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 36,
+  "workflow_index": 9
+}
